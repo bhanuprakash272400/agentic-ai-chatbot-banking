@@ -1,0 +1,43 @@
+# Core AI / LLM
+openai
+langchain
+langchain-openai
+langchain-pinecone
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# HuggingFace Embeddings (FREE)
+sentence-transformers
+langchain-huggingface
+transformers
+torch
+
+# Vector Database
+pinecone-client
+
+# Backend
+fastapi
+uvicorn
+
+# Frontend
+streamlit
+gradio
+
+# Data Processing
+pandas
+numpy
+
+# Utilities
+python-dotenv
+pydantic
+tiktoken
+tqdm
+
+# Experiment Tracking
+mlflow
+
+# Visualization
+matplotlib
+seaborn
+plotly
